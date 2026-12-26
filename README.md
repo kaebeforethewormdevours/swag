@@ -9,6 +9,7 @@
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Archive+Black&weight=500&size=90&duration=1000&pause=1000&color=9A0000&multiline=true&width=2600&height=500&lines=What+is+there+to+consume%3F;The+only+difference+between+a+kiss+and+a+bite+is;How+deep+the+teeth+goes%2C;Both+are+able+to+unalive.)
 
 <p align="center">
-  <img width="800" alt="centipede" src="[./IMG_9074.png](https://github.com/user-attachments/assets/fffeefc9-5f6f-4af4-ae02-a5a26197e595)" />
+  <img width="1200" height="675" alt="" src="https://github.com/user-attachments/assets/ee0b913d-2df5-4d99-af63-fc8f27adf6cb” />
 </p>
+
 
